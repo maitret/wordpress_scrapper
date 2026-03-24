@@ -1,0 +1,70 @@
+{
+    "url": "https://example.com",
+    "output_dir": "./webs",
+    "new_domain": null,
+    "use_relative_paths": true,
+    "max_depth": 0,
+    "concurrency": 3,
+    "delay": 1.0,
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36 WP_Scrapper/1.0",
+    "exclude_patterns": [
+        "/wp-admin/",
+        "/wp-login\\.php",
+        "/wp-json/",
+        "/wp-cron\\.php",
+        "/xmlrpc\\.php",
+        "/feed/?$",
+        "\\?s="
+    ],
+    "cdn_patterns": [
+        "cdnjs.cloudflare.com",
+        "cdn.jsdelivr.net",
+        "ajax.googleapis.com",
+        "fonts.googleapis.com",
+        "fonts.gstatic.com",
+        "unpkg.com",
+        "code.jquery.com",
+        "use.fontawesome.com",
+        "www.google-analytics.com",
+        "www.googletagmanager.com"
+    ],
+    "download_images": true,
+    "download_css": true,
+    "download_js": true,
+    "download_fonts": true,
+    "auth_method": null,
+    "wp_username": null,
+    "wp_password": null,
+    "cookies_file": null,
+    "use_playwright": false,
+    "optimize_images": false,
+    "image_quality": 85,
+    "convert_to_webp": false,
+    "upload_to": null,
+    "upload_config": null,
+    "_upload_examples": {
+        "git": {
+            "repo_url": "https://github.com/user/repo.git",
+            "branch": "main",
+            "commit_message": "Static site update"
+        },
+        "s3": {
+            "bucket": "my-bucket",
+            "prefix": "sites/example",
+            "region": "us-east-1",
+            "aws_access_key_id": null,
+            "aws_secret_access_key": null
+        },
+        "gcs": {
+            "bucket": "my-bucket",
+            "prefix": "",
+            "credentials_file": null
+        },
+        "azure": {
+            "container": "my-container",
+            "connection_string": null,
+            "account_name": null,
+            "account_key": null
+        }
+    }
+}

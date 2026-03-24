@@ -1,0 +1,22 @@
+# Core
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+lxml>=5.1.0
+pydantic>=2.5.0
+aiohttp>=3.9.0
+
+# API
+fastapi>=0.109.0
+uvicorn>=0.27.0
+
+# JS Rendering (optional)
+playwright>=1.41.0
+
+# Image optimization (optional)
+Pillow>=10.2.0
+
+# Uploaders (optional - install as needed)
+gitpython>=3.1.0
+boto3>=1.34.0
+google-cloud-storage>=2.14.0
+azure-storage-blob>=12.19.0
